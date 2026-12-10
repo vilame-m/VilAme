@@ -136,3 +136,91 @@
 .music-fallback{display:inline-flex;align-items:center;gap:10px;margin-top:14px;padding:8px 0;border-bottom:1px solid var(--pink);color:#806a89;font-size:11px;letter-spacing:.04em}
 .music-fallback:hover{color:#9A6FB0;border-color:var(--lavender)}.music-comment{margin-top:12px}
 @media(max-width:520px){.music-list{gap:50px;padding-top:4px}.music-track-heading{grid-template-columns:38px minmax(0,1fr);column-gap:15px;margin-bottom:17px}.music-number{padding-right:9px;font-size:18px}.music-track-heading h2{font-size:clamp(22px,6.2vw,30px)}.music-subject{font-size:11px}.music-player{border-radius:2px}}
+/* Small original character logos beside profile names. */
+.profile-name-group{display:flex;align-items:center;gap:clamp(12px,2vw,20px)}
+.profile-character-logo{display:block;flex:0 0 auto;width:clamp(44px,6vw,68px);height:clamp(54px,8vw,88px);object-fit:contain;object-position:center}
+.profile-name-copy{min-width:0}
+@media(max-width:520px){.profile-character-logo{width:44px;height:58px}.profile-name-group{gap:12px}}
+/* Episode archive record template, ready for future entries. */
+.episode-archive{min-height:clamp(220px,34vh,420px);padding:8px 0 clamp(64px,9vw,110px)}
+.episode-records{display:grid;gap:clamp(52px,8vw,88px)}
+.episode-record{display:grid;gap:20px;width:min(100%,820px);margin-inline:auto;padding:28px 0 0;border-top:1px solid var(--lavender)}
+.episode-date{color:#8f7b98;font-size:11px;letter-spacing:.12em}
+.episode-artwork{display:flex;justify-content:center;min-width:0;margin:0}
+.episode-artwork img{display:block;width:auto;max-width:100%;height:auto;max-height:80vh;object-fit:contain}
+.episode-dialogue{display:grid;gap:12px}
+.episode-line{display:grid;grid-template-columns:72px minmax(0,1fr);gap:12px;margin:0;padding:10px 0;border-bottom:1px solid var(--line);color:var(--charcoal);line-height:1.9}
+.episode-speaker{color:#8666A2;font-size:12px;letter-spacing:.06em}.episode-ameli .episode-speaker{color:#B56F95}
+.episode-text{min-width:0;overflow-wrap:anywhere}
+@media(max-width:520px){.episode-archive{min-height:26vh;padding-top:4px}.episode-record{gap:15px;padding-top:22px}.episode-line{grid-template-columns:58px minmax(0,1fr);gap:9px;font-size:14px}.episode-artwork img{max-height:none}}
+/* Character-specific unique magic details inside the existing profile dialogs. */
+.magic-dialog .reader-body,.lightbox#ameli-magic .reader-body{min-height:0;line-height:1.95}
+.magic-heading{margin:0 0 clamp(24px,4vw,38px);padding:0 0 20px;border-bottom:1px solid var(--lavender);text-align:center}
+.magic-name{margin:0;color:var(--charcoal);font:500 clamp(28px,5vw,42px)/1.35 var(--serif);text-wrap:balance}
+.magic-english{margin:5px 0 0;color:#9871AC;font:italic 14px/1.6 var(--serif);letter-spacing:.04em}
+.magic-detail{margin:0 0 25px}.magic-detail:last-child{margin-bottom:0}
+.magic-detail h4{margin:0 0 8px;color:#8666A2;font:500 12px/1.6 var(--sans);letter-spacing:.08em}
+.magic-detail p{margin:0;color:var(--charcoal);font-size:14px;line-height:2}
+.magic-detail p+p{margin-top:14px}
+.magic-quote{margin:0;padding:12px 16px;border-left:2px solid var(--pink);background:linear-gradient(100deg,#FFF8FB,#fff);color:#765B70}
+.magic-quote p{font-family:var(--serif);font-size:clamp(16px,2vw,19px);line-height:1.9}
+@media(max-width:520px){.magic-heading{margin-bottom:23px;padding-bottom:16px}.magic-detail{margin-bottom:21px}.magic-detail p{font-size:13px;line-height:1.9}.magic-quote{padding:10px 12px}}
+/* Center the unique-magic eyebrow in both character dialogs. */
+.magic-dialog .reader > .eyebrow,.lightbox#ameli-magic .reader > .eyebrow{width:100%;margin-inline:auto;padding-inline:12px;text-align:center;box-sizing:border-box}
+/* Unified profile introductions for Vil and Ameli. */
+.profile-introduction{min-height:0;margin:32px 0 30px;padding:26px 0 0;border-top:1px solid var(--line)}
+.profile-intro-tagline{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px;font:500 clamp(14px,1.6vw,17px)/1.5 var(--serif);letter-spacing:.025em}
+.profile-intro-tagline span{display:inline-flex;align-items:center;padding:5px 11px;border:1px solid var(--lavender);border-radius:999px;background:#FCFAFF;color:#68557B;white-space:nowrap}
+.profile-introduction-ameli .profile-intro-tagline span{border-color:#F3C5D5;background:#FFFAFC;color:#9E5B78}
+.profile-introduction-vil .profile-intro-tagline span:nth-child(2){border-color:#C9B5EA;background:#FCFAFF;color:#725D91}
+.profile-intro-copy p{margin:0 0 17px;color:var(--charcoal);font-size:13px;line-height:2.15;letter-spacing:.01em}
+.profile-intro-copy p:last-child{margin-bottom:0}
+@media(max-width:520px){.profile-introduction{margin:25px 0 26px;padding-top:20px}.profile-intro-tagline{gap:7px;margin-bottom:17px;font-size:14px}.profile-intro-tagline span{padding:5px 9px}.profile-intro-copy p{margin-bottom:15px;font-size:13px;line-height:2.05}}
+
+.profile-introduction{border-top:0}
+
+/* Ameli background page: spacious, readable story sections. */
+.ameli-background{display:grid;gap:clamp(42px,7vw,76px);width:min(100%,860px);margin:12px auto 64px}
+.ameli-background-section h2{margin:0 0 20px;padding:0 0 12px;border-bottom:1px solid var(--pink);color:var(--charcoal);font:500 clamp(23px,3.4vw,34px)/1.4 var(--serif)}
+.ameli-background-section:nth-child(2) h2{border-color:var(--lavender)}
+.ameli-background-copy p{margin:0 0 17px;color:var(--charcoal);font-size:14px;line-height:2.15;letter-spacing:.01em}
+.ameli-background-copy p:last-child{margin-bottom:0}
+@media(max-width:520px){.ameli-background{gap:38px;margin:0 auto 48px}.ameli-background-section h2{margin-bottom:15px;padding-bottom:10px;font-size:24px}.ameli-background-copy p{margin-bottom:15px;font-size:13px;line-height:2.05}}
+/* Year-grouped bookshelf works and distinct genre labels. */
+.shelf-categories{display:grid;gap:clamp(42px,7vw,70px);padding:8px 0 clamp(64px,9vw,100px)}
+.shelf-category-heading{display:flex;align-items:center;gap:16px;margin:0 0 20px;color:var(--charcoal);font:500 clamp(28px,4vw,40px)/1.2 var(--serif);letter-spacing:.04em}
+.shelf-category-heading::after{content:"";flex:1;height:1px;background:var(--lavender)}.shelf-category:nth-child(2) .shelf-category-heading::after{background:var(--pink)}
+.shelf-category .shelf-grid{padding:0}
+.shelf-card{min-width:0}
+.book-link{min-width:0;gap:9px}
+.book-genre{display:inline-flex;align-items:center;align-self:flex-start;min-height:24px;padding:3px 10px;border:1px solid;border-radius:999px;font-size:10px;line-height:1.3;letter-spacing:.06em}
+.book-genre-novel{border-color:var(--pink);background:#FFFAFC;color:#9E5B78}
+.book-genre-comic{border-color:var(--lavender);background:#FCFAFF;color:#725D91}
+.book-link-title{overflow-wrap:anywhere}
+@media(max-width:520px){.shelf-categories{gap:42px;padding-top:4px}.shelf-category-heading{gap:12px;margin-bottom:15px;font-size:30px}.shelf-category .shelf-grid{gap:12px}.shelf-card{min-height:170px;padding:18px}.book-link{min-height:128px;padding:16px}}
+/* Additional text styling for the three Other character banners. */
+.other-character-list .banner-copy h2{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px}
+.other-character-motif{display:inline-flex;align-items:center;font-family:var(--sans);font-size:.62em;line-height:1}
+.other-character-description{margin:14px 0 0!important;color:var(--charcoal)!important;font-size:13px!important;line-height:2.05!important;letter-spacing:.01em}
+.other-character-quote{margin:16px 0 0;padding:10px 14px;border-left:2px solid var(--mint);background:#FAFFFD;color:#536D67}
+.other-character-quote p{margin:0!important;color:inherit!important;font:500 15px/1.8 var(--serif)!important}
+.other-character-list .character-banner:nth-child(2) .other-character-quote{border-left-color:var(--butter);background:#FFFCF3;color:#78683F}
+.other-character-list .character-banner:nth-child(3) .other-character-quote{border-left-color:var(--sky);background:#F8FDFF;color:#527181}
+@media(max-width:640px){.other-character-description{font-size:14px!important}.other-character-quote{margin-top:13px;padding:10px 12px}.other-character-quote p{font-size:14px!important}}
+/* Dated episode archive entries and two commemorative designs. */
+.episode-records{gap:clamp(58px,8vw,92px)}
+.episode-record{border-top-color:var(--pink)}.episode-record:nth-child(even){border-top-color:var(--lavender)}
+.episode-date{display:block;width:max-content;max-width:100%;padding:4px 11px;border:1px solid var(--lavender);border-radius:999px;background:#FCFAFF;color:#76638D;font-variant-numeric:tabular-nums}
+.episode-artwork img{object-fit:contain;object-position:center;max-width:100%;height:auto}
+.episode-dialogue{gap:10px}
+.episode-line{grid-template-columns:36px minmax(0,1fr);align-items:start;padding:11px 13px;border:1px solid var(--line);border-radius:2px;background:#fff}
+.episode-speaker{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#FFF5F9;font-size:18px;line-height:1}
+.episode-vil .episode-speaker{background:#F7F2FF}.episode-text{font-size:14px;line-height:1.9}
+.episode-record-special{width:min(100%,920px);padding:clamp(28px,5vw,52px);border:1px solid #F3D8E5;border-radius:2px;background:linear-gradient(145deg,#FFFAFC 0%,#FCFAFF 58%,#FFFDF7 100%);box-shadow:0 10px 34px rgba(139,104,139,.06)}
+.episode-record-special .episode-date{margin-inline:auto}
+.episode-special-title{margin:4px 0 10px;color:#A56F93;font:500 clamp(38px,8vw,76px)/1.2 "Cormorant Garamond","Noto Serif JP",Georgia,serif;letter-spacing:.14em;text-align:center;text-wrap:balance}
+.episode-record-countdown .episode-special-title{color:#8666A2;letter-spacing:.22em;text-shadow:0 2px 18px rgba(216,201,242,.4)}
+.episode-record-halloween{border-color:#FFE49A;background:linear-gradient(145deg,#FFFCF3 0%,#FFF8FC 54%,#FCFAFF 100%)}
+.episode-record-halloween .episode-special-title{color:#A77852;letter-spacing:.07em;text-shadow:0 2px 18px rgba(255,228,154,.42)}
+.episode-record-special .episode-artwork{margin-top:8px}
+@media(max-width:640px){.episode-records{gap:54px}.episode-record{gap:16px;padding-top:22px}.episode-line{grid-template-columns:30px minmax(0,1fr);gap:9px;padding:10px}.episode-speaker{width:27px;height:27px;font-size:17px}.episode-text{font-size:13px;line-height:1.9}.episode-record-special{padding:24px 16px}.episode-special-title{font-size:clamp(34px,10vw,54px);letter-spacing:.1em}.episode-record-countdown .episode-special-title{letter-spacing:.14em}}
