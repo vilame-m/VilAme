@@ -226,10 +226,10 @@
 .episode-record-special .episode-artwork{margin-top:8px}
 @media(max-width:640px){.episode-records{gap:54px}.episode-record{gap:16px;padding-top:22px}.episode-line{grid-template-columns:30px minmax(0,1fr);gap:9px;padding:10px}.episode-speaker{width:27px;height:27px;font-size:17px}.episode-text{font-size:13px;line-height:1.9}.episode-record-special{padding:24px 16px}.episode-special-title{font-size:clamp(34px,10vw,54px);letter-spacing:.1em}.episode-record-countdown .episode-special-title{letter-spacing:.14em}}
 
-/* Keep every character entry readable on narrow screens. */
+/* Keep character banners side by side on narrow screens, as on desktop. */
 @media(max-width:640px){
-  .banner-list > .character-banner{grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto;align-items:start;min-height:0;overflow:visible}
-  .banner-list > .character-banner > .banner-slot{width:min(100%,420px);height:auto;min-height:0;max-height:none;aspect-ratio:3/4;justify-self:center}
-  .banner-list > .character-banner > .banner-copy{display:block;width:100%;min-width:0;padding:22px;overflow:visible}
+  .banner-list > .character-banner{grid-template-columns:minmax(82px,31%) minmax(0,1fr);grid-template-rows:auto;column-gap:0;align-items:start;min-height:0;overflow:visible}
+  .banner-list > .character-banner > .banner-slot{width:100%;height:auto;min-height:0;max-height:none;aspect-ratio:1046/1500;justify-self:stretch;align-self:start}
+  .banner-list > .character-banner > .banner-copy{display:block;width:auto;min-width:0;padding:16px 14px;align-self:center;overflow:visible}
   .banner-list > .character-banner .banner-copy h2,.banner-list > .character-banner .banner-copy p{max-width:100%;overflow-wrap:anywhere}
 }
