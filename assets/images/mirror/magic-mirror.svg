@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 700" role="img" aria-labelledby="mirror-title mirror-desc">
+  <title id="mirror-title">黄金のフレームを持つ魔法の鏡</title>
+  <desc id="mirror-desc">小さな王冠と左右対称の繊細な黄金装飾をまとった、黒い楕円形の鏡。</desc>
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f6e8b7"/><stop offset=".2" stop-color="#bd9855"/><stop offset=".42" stop-color="#fff0bd"/><stop offset=".64" stop-color="#a77c3d"/><stop offset=".82" stop-color="#ead49a"/><stop offset="1" stop-color="#98713b"/>
+    </linearGradient>
+    <linearGradient id="gold-line" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f9edc9"/><stop offset=".52" stop-color="#b38b4f"/><stop offset="1" stop-color="#e8d39e"/>
+    </linearGradient>
+    <radialGradient id="black-glass" cx="44%" cy="34%" r="75%">
+      <stop offset="0" stop-color="#514e56"/><stop offset=".36" stop-color="#302e35"/><stop offset=".72" stop-color="#17171c"/><stop offset="1" stop-color="#08090c"/>
+    </radialGradient>
+    <linearGradient id="soft-reflection" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity=".28"/><stop offset=".4" stop-color="#d9d2e0" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="glass-clip"><ellipse cx="250" cy="365" rx="151" ry="238"/></clipPath>
+  </defs>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <!-- Fine crown at the apex -->
+    <path d="M250 34v16" fill="none" stroke="url(#gold-line)" stroke-width="2"/>
+    <path d="M224 102 231 68 250 87 269 68 276 102 292 117H208Z" fill="url(#gold)" stroke="url(#gold-line)" stroke-width="2.2"/>
+    <path d="m231 69 19 18 19-18M216 108h68" fill="none" stroke="#896735" stroke-opacity=".82" stroke-width="1.2"/>
+    <path d="M250 48 257 58 250 68 243 58Z" fill="#16151a" stroke="#e5ca88" stroke-width="1.5"/>
+    <circle cx="250" cy="58" r="2" fill="#fff0c2"/>
+    <path d="M218 117c9 7 20 10 32 10s23-3 32-10" fill="none" stroke="url(#gold-line)" stroke-width="1.4"/>
+    <!-- Small balanced crest details -->
+    <g fill="none" stroke="url(#gold-line)" stroke-width="1.7">
+      <path d="M211 125c-20-13-36-15-49-9 13 1 20 8 21 17-12-8-24-8-35-2 17 1 25 9 25 20 10-12 22-18 38-18"/>
+      <path d="M289 125c20-13 36-15 49-9-13 1-20 8-21 17 12-8 24-8 35-2-17 1-25 9-25 20-10-12-22-18-38-18"/>
+    </g>
+    <!-- Oval gold frame and dark reflective face -->
+    <ellipse cx="250" cy="365" rx="184" ry="270" fill="none" stroke="url(#gold)" stroke-width="3.2"/>
+    <ellipse cx="250" cy="365" rx="176" ry="262" fill="none" stroke="#fff0c5" stroke-opacity=".62" stroke-width="1.2"/>
+    <ellipse cx="250" cy="365" rx="168" ry="254" fill="none" stroke="#c9a766" stroke-opacity=".8" stroke-width="1" stroke-dasharray="1 8"/>
+    <ellipse cx="250" cy="365" rx="157" ry="244" fill="url(#black-glass)" stroke="url(#gold)" stroke-width="4"/>
+    <ellipse cx="250" cy="365" rx="150" ry="237" fill="none" stroke="#f6e6b4" stroke-opacity=".48" stroke-width="1.2"/>
+    <!-- Restrained, smooth reflections -->
+    <g clip-path="url(#glass-clip)" fill="none">
+      <path d="M115 206c38-51 96-79 156-80-57 32-92 82-110 150-12 47-15 107-8 183-35-65-51-154-38-253Z" fill="url(#soft-reflection)" stroke="none"/>
+      <path d="M340 147c25 31 40 73 45 122" stroke="#fff" stroke-opacity=".25" stroke-width="1.6"/>
+      <path d="M358 218c11 32 17 67 17 105" stroke="#eadfc5" stroke-opacity=".18" stroke-width="1"/>
+      <ellipse cx="250" cy="365" rx="137" ry="224" stroke="#fff" stroke-opacity=".13" stroke-width="1"/>
+      <path d="M147 226c28-39 63-62 105-75" stroke="#d8d0df" stroke-opacity=".13" stroke-width="1.2"/>
+    </g>
+    <!-- Fine mirrored scrollwork -->
+    <g fill="none" stroke="url(#gold-line)" stroke-width="2.1">
+      <path d="M81 259c-22-12-30-31-22-48 8-16 27-19 38-7 10 11 6 27-5 32-9 4-18-1-18-10 0-6 4-10 10-10"/>
+      <path d="M72 295c-13 14-17 30-10 45 7 15 23 20 35 12 11-8 10-24-1-30-8-5-17-1-18 7-1 5 3 9 8 9"/>
+      <path d="M69 371c-14 11-19 26-13 40 5 14 19 20 31 14 11-6 13-20 4-27-7-6-16-4-19 3"/>
+      <path d="M72 450c-13 12-15 29-6 41 8 12 23 14 33 5 9-9 7-22-3-27-8-4-16 0-17 7"/>
+      <path d="M81 522c-11 13-10 29 1 39 10 9 25 8 32-3 7-10 3-22-8-25-8-2-15 4-14 11"/>
+      <path d="M92 246c11 1 20 7 25 17-13-3-22 1-28 10m-17 66c13-4 24-1 32 8-14 0-23 7-27 18m-18 18c11-2 20 1 27 8m-13 79c12-3 23 1 29 11-13-1-21 4-25 13m5 58c11-5 23-4 31 4-13 2-20 9-22 18" stroke-width="1.15"/>
+    </g>
+    <g transform="translate(500 0) scale(-1 1)" fill="none" stroke="url(#gold-line)" stroke-width="2.1">
+      <path d="M81 259c-22-12-30-31-22-48 8-16 27-19 38-7 10 11 6 27-5 32-9 4-18-1-18-10 0-6 4-10 10-10"/>
+      <path d="M72 295c-13 14-17 30-10 45 7 15 23 20 35 12 11-8 10-24-1-30-8-5-17-1-18 7-1 5 3 9 8 9"/>
+      <path d="M69 371c-14 11-19 26-13 40 5 14 19 20 31 14 11-6 13-20 4-27-7-6-16-4-19 3"/>
+      <path d="M72 450c-13 12-15 29-6 41 8 12 23 14 33 5 9-9 7-22-3-27-8-4-16 0-17 7"/>
+      <path d="M81 522c-11 13-10 29 1 39 10 9 25 8 32-3 7-10 3-22-8-25-8-2-15 4-14 11"/>
+      <path d="M92 246c11 1 20 7 25 17-13-3-22 1-28 10m-17 66c13-4 24-1 32 8-14 0-23 7-27 18m-18 18c11-2 20 1 27 8m-13 79c12-3 23 1 29 11-13-1-21 4-25 13m5 58c11-5 23-4 31 4-13 2-20 9-22 18" stroke-width="1.15"/>
+    </g>
+    <!-- Subtle leaf tips -->
+    <g fill="#17151a" stroke="#d1ad68" stroke-width="1.2">
+      <path d="M102 316c-14-15-15-29-2-39 9 15 10 28 2 39Z"/><path d="M398 316c14-15 15-29 2-39-9 15-10 28-2 39Z"/>
+      <path d="M101 436c-15-13-18-27-7-39 11 14 14 27 7 39Z"/><path d="M399 436c15-13 18-27 7-39-11 14-14 27-7 39Z"/>
+      <path d="M120 557c-17-7-24-18-17-32 15 9 21 20 17 32Z"/><path d="M380 557c17-7 24-18 17-32-15 9-21 20-17 32Z"/>
+    </g>
+    <!-- Balanced lower flourish -->
+    <path d="M205 624c12 14 27 22 45 22s33-8 45-22c-3 23-18 38-45 38s-42-15-45-38Z" fill="url(#gold)" stroke="url(#gold-line)" stroke-width="2"/>
+    <path d="M225 639c8 5 16 8 25 8s17-3 25-8m-25-12v20" fill="none" stroke="#75562e" stroke-opacity=".85" stroke-width="1.2"/>
+    <path d="M205 630c-18 6-33 4-44-7 18 2 28-4 33-17 3 12 7 19 11 24Zm90 0c18 6 33 4 44-7-18 2-28-4-33-17-3 12-7 19-11 24Z" fill="#17151a" stroke="#d4b16e" stroke-width="1.3"/>
+    <g fill="#e7cf96" stroke="#fff1c6" stroke-width=".8"><path d="m137 184 4 7 8 1-6 5 2 8-8-4-7 4 1-8-6-5 8-1Z"/><path d="m363 184 4 7 8 1-6 5 2 8-8-4-7 4 1-8-6-5 8-1Z"/><circle cx="88" cy="599" r="2.5"/><circle cx="412" cy="599" r="2.5"/></g>
+  </g>
+</svg>
