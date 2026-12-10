@@ -241,3 +241,6 @@
   .banner-list > .character-banner .other-character-quote p{margin:0!important;font-size:clamp(9px,2.4vw,10px)!important;line-height:1.4!important}
   .banner-list > .character-banner .banner-link{gap:8px;margin-top:7px;padding:6px 0;font-size:8px;letter-spacing:.08em}
 }
+
+/* Slightly shorter portrait crops align supporting character banners with their text on phones. */
+@media(max-width:640px){.other-character-list > .character-banner > .banner-slot{aspect-ratio:4/5}}
